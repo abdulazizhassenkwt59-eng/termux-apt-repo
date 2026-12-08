@@ -1,0 +1,14 @@
+Package: nulltrace
+Version: 1.0.0
+Architecture: all
+Maintainer: Abdul Aziz <abdulazizhassenkwt59-eng@users.noreply.github.com>
+Depends: bash, coreutils, curl, git, termux-api
+Filename: ./nulltrace_1.0.0_all.deb
+Size: 4852
+MD5sum: ce8b7fa8f499b439343a7952eac41276
+SHA1: 8553ce34d73ecf42f39f9739f7bb31bd6668f563
+SHA256: 5137686cb17083079baa3fcfee45bab22895ecf06125871300c8d7848fada5d4
+Section: utils
+Priority: optional
+Description: Secure local media shredder, Android MediaStore flusher, and search cache purge utility.
+
