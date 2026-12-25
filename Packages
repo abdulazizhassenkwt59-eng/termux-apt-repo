@@ -14,6 +14,20 @@ Description: Aether (AetherShell) - Offline Termux AI coding & systems agent
  Lightweight local coding agent powered by llama-server and Qwen3-0.6B
  with xwrt permission gating, surgical patching, and optional Shizuku support.
 
+Package: goduser2
+Version: 1.0.0
+Architecture: all
+Maintainer: Abdul Aziz <abdulazizhassenkwt59-eng@users.noreply.github.com>
+Depends: python, openssl-tool
+Filename: ./goduser2_1.0.0_all.deb
+Size: 7636
+MD5sum: e9283f23132cdc650b4c139e62b3cfeb
+SHA1: f71ca6a8738ac9f92a8065346bdc91391df3f33f
+SHA256: 179fc73e5ee110d616482da2bdfa8848aebdfa78caf63a070cfba4a03ffe961e
+Section: utils
+Priority: optional
+Description: Pure-Termux CLI user gate with HMAC pkg.sig, 64-bit sig_id, and 0xFF fuse revocation.
+
 Package: nulltrace
 Version: 1.0.1
 Architecture: all
