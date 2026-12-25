@@ -1,3 +1,19 @@
+Package: aethershell
+Version: 1.0.0
+Architecture: all
+Maintainer: abdulazizhassenkwt59-eng
+Depends: python, curl
+Filename: ./aethershell_1.0.0_all.deb
+Size: 6580
+MD5sum: 0cf41c2a481612a2e02638f10e2b3b06
+SHA1: 5e2d8a28442595861435d10c346669712ea87b90
+SHA256: 4514d5e8b9845cc2eb9a76dbbd2593de4bf36ba9efce934a8e65216ce03341b0
+Section: utils
+Priority: optional
+Description: Aether (AetherShell) - Offline Termux AI coding & systems agent
+ Lightweight local coding agent powered by llama-server and Qwen3-0.6B
+ with xwrt permission gating, surgical patching, and optional Shizuku support.
+
 Package: nulltrace
 Version: 1.0.1
 Architecture: all
